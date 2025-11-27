@@ -1,0 +1,62 @@
+;
+; KMDF-Driver.inf
+;
+
+[Version]
+Signature   = "$WINDOWS NT$"
+Class       = System ; TODO: specify appropriate Class
+ClassGuid   = {4d36e97d-e325-11ce-bfc1-08002be10318} ; TODO: specify appropriate ClassGuid
+Provider    = %ManufacturerName%
+CatalogFile = KMDF-Driver.cat
+DriverVer = 11/27/2025,18.32.55.154
+PnpLockdown = 1
+
+[DestinationDirs]
+DefaultDestDir = 13
+
+[SourceDisksNames]
+1 = %DiskName%,,,""
+
+[SourceDisksFiles]
+KMDF-Driver.sys = 1,,
+
+;*****************************************
+; Install Section
+;*****************************************
+
+[Manufacturer]
+%ManufacturerName% = Standard,NTamd64.10.0...16299 ; %13% support introduced in build 16299
+
+[Standard.NTamd64.10.0...16299]
+%KMDF-Driver.DeviceDesc% = KMDF-Driver_Device, Root\KMDF-Driver ; TODO: edit hw-id
+
+[KMDF-Driver_Device.NT]
+CopyFiles = File_Copy
+
+[File_Copy]
+KMDF-Driver.sys
+
+;-------------- Service installation
+[KMDF-Driver_Device.NT.Services]
+AddService = KMDF-Driver,%SPSVCINST_ASSOCSERVICE%, KMDF-Driver_Service_Inst
+
+; -------------- KMDF-Driver driver install sections
+[KMDF-Driver_Service_Inst]
+DisplayName    = %KMDF-Driver.SVCDESC%
+ServiceType    = 1               ; SERVICE_KERNEL_DRIVER
+StartType      = 3               ; SERVICE_DEMAND_START
+ErrorControl   = 1               ; SERVICE_ERROR_NORMAL
+ServiceBinary  = %13%\KMDF-Driver.sys
+
+[KMDF-Driver_Device.NT.Wdf]
+KmdfService = KMDF-Driver, KMDF-Driver_wdfsect
+
+[KMDF-Driver_wdfsect]
+KmdfLibraryVersion = 1.15
+
+[Strings]
+SPSVCINST_ASSOCSERVICE = 0x00000002
+ManufacturerName = "<Your manufacturer name>" ;TODO: Replace with your manufacturer name
+DiskName = "KMDF-Driver Installation Disk"
+KMDF-Driver.DeviceDesc = "KMDF-Driver Device"
+KMDF-Driver.SVCDESC = "KMDF-Driver Service"

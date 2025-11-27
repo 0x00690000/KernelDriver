@@ -1,0 +1,8 @@
+﻿  Building 'KM' with toolset 'WindowsKernelModeDriver10.0' and the 'Windows Driver' target platform.
+  KMDF-Driver.vcxproj -> C:\Users\Julian\Desktop\VS\KMDF-Driver\x64\Release\KM.sys
+  Done Adding Additional Store
+  Successfully signed: C:\Users\Julian\Desktop\VS\KMDF-Driver\x64\Release\KM.sys
+  
+  Driver is 'Windows Driver'.
+  DrvCat task was skipped as there was no catalog file to process
+  

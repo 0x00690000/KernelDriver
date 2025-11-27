@@ -1,0 +1,45 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "KM", "KMDF-Driver\KMDF-Driver.vcxproj", "{5FDDDEE4-5558-B4D9-44B9-6A22572D5D7A}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "UM", "UM\UM.vcxproj", "{A54CFAF7-A621-4918-8D90-6BF8DBE690DF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|ARM64 = Debug|ARM64
+		Debug|x64 = Debug|x64
+		Release|ARM64 = Release|ARM64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5FDDDEE4-5558-B4D9-44B9-6A22572D5D7A}.Debug|ARM64.ActiveCfg = Debug|ARM64
+		{5FDDDEE4-5558-B4D9-44B9-6A22572D5D7A}.Debug|ARM64.Build.0 = Debug|ARM64
+		{5FDDDEE4-5558-B4D9-44B9-6A22572D5D7A}.Debug|ARM64.Deploy.0 = Debug|ARM64
+		{5FDDDEE4-5558-B4D9-44B9-6A22572D5D7A}.Debug|x64.ActiveCfg = Debug|x64
+		{5FDDDEE4-5558-B4D9-44B9-6A22572D5D7A}.Debug|x64.Build.0 = Debug|x64
+		{5FDDDEE4-5558-B4D9-44B9-6A22572D5D7A}.Debug|x64.Deploy.0 = Debug|x64
+		{5FDDDEE4-5558-B4D9-44B9-6A22572D5D7A}.Release|ARM64.ActiveCfg = Release|ARM64
+		{5FDDDEE4-5558-B4D9-44B9-6A22572D5D7A}.Release|ARM64.Build.0 = Release|ARM64
+		{5FDDDEE4-5558-B4D9-44B9-6A22572D5D7A}.Release|ARM64.Deploy.0 = Release|ARM64
+		{5FDDDEE4-5558-B4D9-44B9-6A22572D5D7A}.Release|x64.ActiveCfg = Release|x64
+		{5FDDDEE4-5558-B4D9-44B9-6A22572D5D7A}.Release|x64.Build.0 = Release|x64
+		{5FDDDEE4-5558-B4D9-44B9-6A22572D5D7A}.Release|x64.Deploy.0 = Release|x64
+		{A54CFAF7-A621-4918-8D90-6BF8DBE690DF}.Debug|ARM64.ActiveCfg = Debug|x64
+		{A54CFAF7-A621-4918-8D90-6BF8DBE690DF}.Debug|ARM64.Build.0 = Debug|x64
+		{A54CFAF7-A621-4918-8D90-6BF8DBE690DF}.Debug|x64.ActiveCfg = Debug|x64
+		{A54CFAF7-A621-4918-8D90-6BF8DBE690DF}.Debug|x64.Build.0 = Debug|x64
+		{A54CFAF7-A621-4918-8D90-6BF8DBE690DF}.Release|ARM64.ActiveCfg = Release|x64
+		{A54CFAF7-A621-4918-8D90-6BF8DBE690DF}.Release|ARM64.Build.0 = Release|x64
+		{A54CFAF7-A621-4918-8D90-6BF8DBE690DF}.Release|x64.ActiveCfg = Release|x64
+		{A54CFAF7-A621-4918-8D90-6BF8DBE690DF}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EA4BC700-5B56-40CD-9E5D-AB9B04197168}
+	EndGlobalSection
+EndGlobal
